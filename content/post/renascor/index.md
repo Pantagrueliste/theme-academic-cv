@@ -85,5 +85,3 @@ Because AI is breaking the technical lock. What used to require a programmer, a 
 The catalogue, the corpus and the Atlas are open: [Renascor site](https://pantagrueliste.github.io/renascor/), [data on Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [code on GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Every rejected resource is documented, and corrections are welcome.
 
 **Sources.** Renascor v1.6.0 (site and `data.json`); GitHub repository (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; Atlas build v2.5 (Hypatia cluster, St Andrews).
-
-**Known biases.** The USTC counts European print only, by title; the Renascor corpus counts words, manuscripts included; a few absences from the USTC come down to language coding (Ancient/Modern Greek, Scots/English).

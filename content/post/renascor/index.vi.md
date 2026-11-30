@@ -86,5 +86,3 @@ Vì AI đang phá vỡ rào cản kỹ thuật. Những gì trước đây đòi
 Danh mục, kho ngữ liệu và Atlas đều mở: [trang web Renascor](https://pantagrueliste.github.io/renascor/), [dữ liệu trên Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [mã nguồn trên GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Mỗi nguồn tài nguyên bị từ chối đều được ghi lại, và mọi sự chỉnh sửa đều được hoan nghênh.
 
 **Nguồn.** Renascor v1.6.0 (trang web và `data.json`); kho GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; bản dựng Atlas v2.5 (cụm máy Hypatia, St Andrews).
-
-**Những thiên lệch đã nhận biết.** USTC chỉ đếm ấn phẩm in châu Âu, theo nhan đề; kho ngữ liệu Renascor đếm từ, kể cả bản thảo; một vài khoảng trống của USTC là do cách mã hóa ngôn ngữ (tiếng Hy Lạp cổ/hiện đại, tiếng Scots/tiếng Anh).

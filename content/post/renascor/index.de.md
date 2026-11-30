@@ -86,5 +86,3 @@ Weil KI die technische Sperre sprengt. Was früher einen Informatiker, eine TEI-
 Katalog, Korpus und Atlas sind offen: [Renascor-Website](https://pantagrueliste.github.io/renascor/), [Daten auf Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [Code auf GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Jede abgelehnte Ressource ist dokumentiert, und jede Korrektur ist willkommen.
 
 **Quellen.** Renascor v1.6.0 (Website und `data.json`); GitHub-Repositorium (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; Atlas-Build v2.5 (Cluster Hypatia, St Andrews).
-
-**Bekannte Verzerrungen.** Der USTC zählt nur den europäischen Buchdruck, nach Titeln; das Renascor-Korpus zählt Wörter, Handschriften eingeschlossen; einige Lücken im USTC gehen auf die Sprachkodierung zurück (Alt-/Neugriechisch, Scots/Englisch).

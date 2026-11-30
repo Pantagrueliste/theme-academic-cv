@@ -86,5 +86,3 @@ categories:
 الفهرس والمدونة والأطلس مفتوحة: [موقع Renascor](https://pantagrueliste.github.io/renascor/)، [البيانات على Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610)، [الشيفرة على GitHub (MIT)](https://github.com/Pantagrueliste/renascor). كل مورد مرفوض موثَّق، وكل تصحيح موضع ترحيب.
 
 **المصادر.** Renascor v1.6.0 (الموقع و`data.json`)؛ مستودع GitHub (MIT)؛ Zenodo (CC0، DOI 10.5281/zenodo.23345610)؛ `ustc_banded_2026-07-16.csv` (USTC، 1450-1700)؛ `corpus_master.2026-11-28.v2026.11b.sqlite`؛ بناء الأطلس v2.5 (عنقود Hypatia، St Andrews).
-
-**انحيازات معترف بها.** لا يحصي USTC سوى المطبوع الأوروبي، بالعناوين؛ أما مدونة Renascor فتحصي الكلمات، بما فيها المخطوطات؛ وبعض الغيابات في USTC تعود إلى ترميز اللغات (اليونانية القديمة/الحديثة، الاسكتلندية/الإنجليزية).

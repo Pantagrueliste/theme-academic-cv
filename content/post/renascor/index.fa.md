@@ -86,5 +86,3 @@ Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor)، داده‌ها
 فهرست، پیکره و اطلس باز هستند: [وب‌گاه Renascor](https://pantagrueliste.github.io/renascor/)، [داده‌ها در Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610)، [کد در GitHub (MIT)](https://github.com/Pantagrueliste/renascor). هر منبع ردشده مستند شده است و هر اصلاحی خوش‌آمد است.
 
 **منابع.** Renascor v1.6.0 (وب‌گاه و `data.json`)؛ مخزن GitHub (MIT)؛ Zenodo (CC0، DOI 10.5281/zenodo.23345610)؛ `ustc_banded_2026-07-16.csv` (USTC، 1450-1700)؛ `corpus_master.2026-11-28.v2026.11b.sqlite`؛ ساخت اطلس v2.5 (خوشهٔ Hypatia، St Andrews).
-
-**سوگیری‌های پذیرفته‌شده.** USTC تنها چاپ اروپایی را، بر اساس عنوان، می‌شمارد؛ پیکرهٔ Renascor واژه‌ها را می‌شمارد، از جمله نسخه‌های خطی؛ برخی غیبت‌ها در USTC به کدگذاری زبان‌ها برمی‌گردد (یونانی باستان/نو، اسکاتس/انگلیسی).

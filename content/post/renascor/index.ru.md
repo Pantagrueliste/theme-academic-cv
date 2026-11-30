@@ -86,5 +86,3 @@ Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), данные н�
 Каталог, корпус и Атлас открыты: [сайт Renascor](https://pantagrueliste.github.io/renascor/), [данные на Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [код на GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Каждый отклонённый ресурс задокументирован, и любые исправления приветствуются.
 
 **Источники.** Renascor v1.6.0 (сайт и `data.json`); репозиторий GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; сборка Атласа v2.5 (кластер Hypatia, St Andrews).
-
-**Признанные перекосы.** USTC учитывает только европейскую печать, по названиям; корпус Renascor считает слова, включая рукописи; некоторые лакуны USTC объясняются кодированием языков (древне-/новогреческий, скотс/английский).
