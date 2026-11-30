@@ -1,11 +1,11 @@
 ---
 title: "Na jakim etapie jest cyfryzacja tekstów renesansowych?"
-subtitle: "362 zasoby, 71 języków, 2,19 miliarda słów: bilans Renascor"
+subtitle: "363 zasoby, 71 języków, 2,19 miliarda słów: bilans Renascor"
 
 summary: >
   Sztuczna inteligencja oddaje łańcuch wytwarzania cyfrowej edycji krytycznej w ręce pojedynczego badacza, a liczba projektów zaraz eksploduje.
   Zanim nadejdzie ta fala, trzeba wiedzieć, co już istnieje: w jakich językach, na jakich licencjach, w jakich formatach.
-  Renascor kataloguje 362 zasoby i mierzy, w liczbach, czego wciąż brakuje.
+  Renascor kataloguje 363 zasoby i mierzy, w liczbach, czego wciąż brakuje.
 
 date: "2026-11-30T00:00:00Z"
 lastmod: "2026-11-30T00:00:00Z"
@@ -15,7 +15,7 @@ featured: true
 machine_translated: true
 
 image:
-  caption: 'Katalog [Renascor](https://pantagrueliste.github.io/renascor/), wersja 1.6.0, dane na 29 listopada 2026.'
+  caption: 'Katalog [Renascor](https://pantagrueliste.github.io/renascor/), wersja 1.7.0, dane na 30 listopada 2026.'
   focal_point: "Top"
   placement: 2
   preview_only: false
@@ -39,11 +39,11 @@ Na jakim etapie jest cyfryzacja tekstów renesansowych po dziesięcioleciach pro
 
 ## Bilans w liczbach
 
-Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), dane na 29 listopada 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) kataloguje 362 zasoby cyfrowe obejmujące 71 języków, składające się na korpus 224 816 tekstów i 2,19 miliarda słów. Katalog dokumentuje także swoje odmowy: 85 odrzuconych zasobów, wraz z uzasadnieniem. Kod jest na licencji MIT, dane na CC0.
+Renascor ([v1.7.0](https://github.com/Pantagrueliste/renascor), dane na 30 listopada 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) kataloguje 363 zasoby cyfrowe obejmujące 71 języków, składające się na korpus 226 228 tekstów i 2,19 miliarda słów. Katalog dokumentuje także swoje odmowy: 85 odrzuconych zasobów, wraz z uzasadnieniem. Kod jest na licencji MIT, dane na CC0.
 
 Trzy liczby podsumowują stan rzeczy:
 
-- **53 %** zasobów jest w TEI/XML, czytelnym maszynowo formacie edytorskim humanistyki cyfrowej;
+- **52 %** zasobów jest w TEI/XML, czytelnym maszynowo formacie edytorskim humanistyki cyfrowej;
 - **65 %** oferuje API lub zrzut do pobrania;
 - **63 %** nie ma żadnej otwartej licencji: większość jest objęta prawem autorskim, „mieszana” albo pozbawiona jakiejkolwiek informacji.
 
@@ -75,14 +75,14 @@ Trzy wąskie gardła, zmierzone, a nie tylko stwierdzone:
 
 1. **Licencje.** 63 % zasobów nie jest otwartych.
 2. **Dostęp maszynowy.** Spośród 54 prześwietlonych zasobów z katalogu EMR tylko 15 dało się odczytać masowo. Pozostałe blokują przez HTTP 403, wyzwanie Anubis, Cloudflare Turnstile lub uwierzytelnianie: mechanizmy przetestowane i nazwane jeden po drugim.
-3. **Format.** 47 % zasobów pozostaje wyłącznie w HTML, bez użytecznego kodowania.
+3. **Format.** 48 % zasobów pozostaje wyłącznie w HTML, bez użytecznego kodowania.
 
 Dochodzi do tego czwarte wyzwanie: zagregowanie nazwanych encji, które tak wiele projektów koduje już w izolacji.
 
 ## Dlaczego teraz
 
-Bo AI rozsadza techniczną blokadę. To, co wymagało informatyka, warsztatu TEI i budżetu projektowego, staje się dostępne dla pojedynczego badacza: nie sama edycja krytyczna, która pozostaje pracą filologiczną, lecz łańcuch jej wytwarzania. Stawka przesuwa się zatem ku odkrywalności, licencjom i interoperacyjności: dokładnie temu, co zapewnia żywy katalog oparty na wersjonowanym korpusie, z warstwą ekstrakcji czytającą TEI. Stąd odpowiedź na pytanie postawione na wstępie: 362 zdiagnozowane zasoby, 2,19 miliarda słów, 71 języków i mapa tego, co pozostaje do zrobienia.
+Bo AI rozsadza techniczną blokadę. To, co wymagało informatyka, warsztatu TEI i budżetu projektowego, staje się dostępne dla pojedynczego badacza: nie sama edycja krytyczna, która pozostaje pracą filologiczną, lecz łańcuch jej wytwarzania. Stawka przesuwa się zatem ku odkrywalności, licencjom i interoperacyjności: dokładnie temu, co zapewnia żywy katalog oparty na wersjonowanym korpusie, z warstwą ekstrakcji czytającą TEI. Stąd odpowiedź na pytanie postawione na wstępie: 363 zdiagnozowane zasoby, 2,19 miliarda słów, 71 języków i mapa tego, co pozostaje do zrobienia.
 
 Katalog, korpus i Atlas są otwarte: [strona Renascor](https://pantagrueliste.github.io/renascor/), [dane na Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [kod na GitHubie (MIT)](https://github.com/Pantagrueliste/renascor). Każdy odrzucony zasób jest udokumentowany, a wszelkie poprawki są mile widziane.
 
-**Źródła.** Renascor v1.6.0 (strona i `data.json`); repozytorium GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; build Atlasu v2.5 (klaster Hypatia, St Andrews).
+**Źródła.** Renascor v1.7.0 (strona i `data.json`); repozytorium GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-30.v2026.11g.sqlite`; build Atlasu v2.5 (klaster Hypatia, St Andrews).

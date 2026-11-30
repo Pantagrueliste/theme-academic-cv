@@ -1,11 +1,11 @@
 ---
 title: "Hoe ver staat de digitalisering van renaissanceteksten?"
-subtitle: "362 bronnen, 71 talen, 2,19 miljard woorden: de stand van zaken volgens Renascor"
+subtitle: "363 bronnen, 71 talen, 2,19 miljard woorden: de stand van zaken volgens Renascor"
 
 summary: >
   AI brengt de productieketen van een digitale kritische editie binnen bereik van één onderzoeker, en het aantal projecten gaat exploderen.
   Vóór die golf moeten we weten wat er al bestaat: in welke talen, onder welke licenties, in welke formaten.
-  Renascor catalogiseert 362 bronnen en meet, met cijfers, wat er nog ontbreekt.
+  Renascor catalogiseert 363 bronnen en meet, met cijfers, wat er nog ontbreekt.
 
 date: "2026-11-30T00:00:00Z"
 lastmod: "2026-11-30T00:00:00Z"
@@ -15,7 +15,7 @@ featured: true
 machine_translated: true
 
 image:
-  caption: 'De catalogus [Renascor](https://pantagrueliste.github.io/renascor/), versie 1.6.0, gegevens per 29 november 2026.'
+  caption: 'De catalogus [Renascor](https://pantagrueliste.github.io/renascor/), versie 1.7.0, gegevens per 30 november 2026.'
   focal_point: "Top"
   placement: 2
   preview_only: false
@@ -39,11 +39,11 @@ Hoe ver staat de digitalisering van renaissanceteksten, na decennia van digital-
 
 ## De cijfers
 
-Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), gegevens per 29 november 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) catalogiseert 362 digitale bronnen in 71 talen, voor een corpus van 224.816 teksten en 2,19 miljard woorden. De catalogus documenteert ook zijn afwijzingen: 85 terzijde gelegde bronnen, met de redenen. De code valt onder de MIT-licentie, de gegevens onder CC0.
+Renascor ([v1.7.0](https://github.com/Pantagrueliste/renascor), gegevens per 30 november 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) catalogiseert 363 digitale bronnen in 71 talen, voor een corpus van 226.228 teksten en 2,19 miljard woorden. De catalogus documenteert ook zijn afwijzingen: 85 terzijde gelegde bronnen, met de redenen. De code valt onder de MIT-licentie, de gegevens onder CC0.
 
 Drie cijfers vatten de stand van zaken samen:
 
-- **53 %** van de bronnen is in TEI/XML, het machineleesbare editieformaat van de digital humanities;
+- **52 %** van de bronnen is in TEI/XML, het machineleesbare editieformaat van de digital humanities;
 - **65 %** biedt een API of een downloadbare dump aan;
 - **63 %** heeft geen enkele open licentie: de meeste vallen onder copyright, zijn „gemengd” of dragen helemaal geen vermelding.
 
@@ -75,14 +75,14 @@ Drie knelpunten, gemeten in plaats van beweerd:
 
 1. **De licenties.** 63 % van de bronnen is niet open.
 2. **De machinetoegang.** Van 54 doorgelichte bronnen uit de EMR-directory waren er slechts 15 in bulk leesbaar. De andere blokkeren met HTTP 403, een Anubis-uitdaging, Cloudflare Turnstile of authenticatie: mechanismen die één voor één getest en benoemd zijn.
-3. **Het formaat.** 47 % van de bronnen blijft alleen in HTML, zonder bruikbare codering.
+3. **Het formaat.** 48 % van de bronnen blijft alleen in HTML, zonder bruikbare codering.
 
 Daar komt een vierde uitdaging bij: het samenbrengen van de benoemde entiteiten die zoveel projecten al afzonderlijk coderen.
 
 ## Waarom nu
 
-Omdat AI het technische slot openbreekt. Wat vroeger een programmeur, een TEI-werkplaats en een projectbudget vergde, komt binnen bereik van één onderzoeker: niet de kritische editie zelf, die filologisch werk blijft, maar de keten die haar voortbrengt. De inzet verschuift daarom naar vindbaarheid, licentie en interoperabiliteit: precies wat een levende catalogus biedt, gesteund door een geversioneerd corpus, met een extractielaag die de TEI leest. Vandaar het antwoord op de openingsvraag: 362 gediagnosticeerde bronnen, 2,19 miljard woorden, 71 talen en een kaart van wat er nog te doen staat.
+Omdat AI het technische slot openbreekt. Wat vroeger een programmeur, een TEI-werkplaats en een projectbudget vergde, komt binnen bereik van één onderzoeker: niet de kritische editie zelf, die filologisch werk blijft, maar de keten die haar voortbrengt. De inzet verschuift daarom naar vindbaarheid, licentie en interoperabiliteit: precies wat een levende catalogus biedt, gesteund door een geversioneerd corpus, met een extractielaag die de TEI leest. Vandaar het antwoord op de openingsvraag: 363 gediagnosticeerde bronnen, 2,19 miljard woorden, 71 talen en een kaart van wat er nog te doen staat.
 
 De catalogus, het corpus en de Atlas zijn open: [Renascor-website](https://pantagrueliste.github.io/renascor/), [gegevens op Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [code op GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Elke afgewezen bron is gedocumenteerd, en elke correctie is welkom.
 
-**Bronnen.** Renascor v1.6.0 (website en `data.json`); GitHub-repository (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; Atlas-build v2.5 (Hypatia-cluster, St Andrews).
+**Bronnen.** Renascor v1.7.0 (website en `data.json`); GitHub-repository (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-30.v2026.11g.sqlite`; Atlas-build v2.5 (Hypatia-cluster, St Andrews).

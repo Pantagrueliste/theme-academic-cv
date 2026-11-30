@@ -1,11 +1,11 @@
 ---
 title: "Wie weit ist die Digitalisierung der Renaissance-Texte?"
-subtitle: "362 Ressourcen, 71 Sprachen, 2,19 Milliarden Wörter: eine Bestandsaufnahme mit Renascor"
+subtitle: "363 Ressourcen, 71 Sprachen, 2,19 Milliarden Wörter: eine Bestandsaufnahme mit Renascor"
 
 summary: >
   KI bringt die Produktionskette einer digitalen kritischen Edition in die Reichweite einzelner Forschender, und die Zahl der Projekte wird explodieren.
   Bevor diese Welle kommt, muss man wissen, was bereits existiert: in welchen Sprachen, unter welchen Lizenzen, in welchen Formaten.
-  Renascor katalogisiert 362 Ressourcen und misst mit Zahlen, was noch fehlt.
+  Renascor katalogisiert 363 Ressourcen und misst mit Zahlen, was noch fehlt.
 
 date: "2026-11-30T00:00:00Z"
 lastmod: "2026-11-30T00:00:00Z"
@@ -15,7 +15,7 @@ featured: true
 machine_translated: true
 
 image:
-  caption: 'Der Katalog [Renascor](https://pantagrueliste.github.io/renascor/), Version 1.6.0, Datenstand 29. November 2026.'
+  caption: 'Der Katalog [Renascor](https://pantagrueliste.github.io/renascor/), Version 1.7.0, Datenstand 30. November 2026.'
   focal_point: "Top"
   placement: 2
   preview_only: false
@@ -39,11 +39,11 @@ Wie weit ist die Digitalisierung der Renaissance-Texte nach Jahrzehnten von Digi
 
 ## Der Befund in Zahlen
 
-Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), Datenstand 29. November 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) katalogisiert 362 digitale Ressourcen in 71 Sprachen, für ein Korpus von 224.816 Texten und 2,19 Milliarden Wörtern. Der Katalog dokumentiert auch seine Ablehnungen: 85 ausgeschiedene Ressourcen, mit Begründung. Der Code steht unter MIT-Lizenz, die Daten unter CC0.
+Renascor ([v1.7.0](https://github.com/Pantagrueliste/renascor), Datenstand 30. November 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) katalogisiert 363 digitale Ressourcen in 71 Sprachen, für ein Korpus von 226.228 Texten und 2,19 Milliarden Wörtern. Der Katalog dokumentiert auch seine Ablehnungen: 85 ausgeschiedene Ressourcen, mit Begründung. Der Code steht unter MIT-Lizenz, die Daten unter CC0.
 
 Drei Zahlen fassen die Lage zusammen:
 
-- **53 %** der Ressourcen liegen in TEI/XML vor, dem maschinenlesbaren Editionsformat der Digital Humanities;
+- **52 %** der Ressourcen liegen in TEI/XML vor, dem maschinenlesbaren Editionsformat der Digital Humanities;
 - **65 %** bieten eine API oder einen herunterladbaren Dump an;
 - **63 %** haben keine offene Lizenz: die meisten stehen unter Copyright, sind „gemischt“ oder tragen gar keine Angabe.
 
@@ -75,14 +75,14 @@ Drei Engpässe, gemessen statt behauptet:
 
 1. **Die Lizenzen.** 63 % der Ressourcen sind nicht offen.
 2. **Der maschinelle Zugang.** Von 54 geprüften Ressourcen aus dem EMR-Verzeichnis ließen sich nur 15 massenhaft lesen. Die anderen blockieren mit HTTP 403, einer Anubis-Prüfung, Cloudflare Turnstile oder einer Authentifizierung: Mechanismen, einer nach dem anderen getestet und benannt.
-3. **Das Format.** 47 % der Ressourcen liegen nur als HTML vor, ohne nutzbare Kodierung.
+3. **Das Format.** 48 % der Ressourcen liegen nur als HTML vor, ohne nutzbare Kodierung.
 
 Hinzu kommt ein viertes Anliegen: die benannten Entitäten zusammenzuführen, die so viele Projekte bereits isoliert kodieren.
 
 ## Warum jetzt
 
-Weil KI die technische Sperre sprengt. Was früher einen Informatiker, eine TEI-Werkstatt und ein Projektbudget erforderte, wird für eine einzelne Forscherin oder einen einzelnen Forscher erreichbar: nicht die kritische Edition selbst, die philologische Arbeit bleibt, sondern ihre Produktionskette. Der Einsatz verlagert sich daher auf Auffindbarkeit, Lizenz und Interoperabilität: genau das, was ein lebendiger Katalog liefert, der sich auf ein versioniertes Korpus stützt, mit einer Extraktionsschicht, die das TEI liest. Daher die Antwort auf die Eingangsfrage: 362 diagnostizierte Ressourcen, 2,19 Milliarden Wörter, 71 Sprachen und eine Karte dessen, was noch zu tun bleibt.
+Weil KI die technische Sperre sprengt. Was früher einen Informatiker, eine TEI-Werkstatt und ein Projektbudget erforderte, wird für eine einzelne Forscherin oder einen einzelnen Forscher erreichbar: nicht die kritische Edition selbst, die philologische Arbeit bleibt, sondern ihre Produktionskette. Der Einsatz verlagert sich daher auf Auffindbarkeit, Lizenz und Interoperabilität: genau das, was ein lebendiger Katalog liefert, der sich auf ein versioniertes Korpus stützt, mit einer Extraktionsschicht, die das TEI liest. Daher die Antwort auf die Eingangsfrage: 363 diagnostizierte Ressourcen, 2,19 Milliarden Wörter, 71 Sprachen und eine Karte dessen, was noch zu tun bleibt.
 
 Katalog, Korpus und Atlas sind offen: [Renascor-Website](https://pantagrueliste.github.io/renascor/), [Daten auf Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [Code auf GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Jede abgelehnte Ressource ist dokumentiert, und jede Korrektur ist willkommen.
 
-**Quellen.** Renascor v1.6.0 (Website und `data.json`); GitHub-Repositorium (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; Atlas-Build v2.5 (Cluster Hypatia, St Andrews).
+**Quellen.** Renascor v1.7.0 (Website und `data.json`); GitHub-Repositorium (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-30.v2026.11g.sqlite`; Atlas-Build v2.5 (Cluster Hypatia, St Andrews).

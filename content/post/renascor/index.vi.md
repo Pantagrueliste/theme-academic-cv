@@ -1,11 +1,11 @@
 ---
 title: "Việc số hóa các văn bản thời Phục Hưng đã đi đến đâu?"
-subtitle: "362 nguồn tài nguyên, 71 ngôn ngữ, 2,19 tỷ từ: bức tranh toàn cảnh của Renascor"
+subtitle: "363 nguồn tài nguyên, 71 ngôn ngữ, 2,19 tỷ từ: bức tranh toàn cảnh của Renascor"
 
 summary: >
   AI đang đưa dây chuyền tạo ra một ấn bản phê bình kỹ thuật số vào tầm tay của một nhà nghiên cứu đơn lẻ, và số lượng dự án sắp bùng nổ.
   Trước làn sóng ấy, cần biết những gì đã tồn tại: bằng ngôn ngữ nào, theo giấy phép nào, ở định dạng nào.
-  Renascor lập danh mục 362 nguồn tài nguyên và đo lường, bằng con số, những gì còn thiếu.
+  Renascor lập danh mục 363 nguồn tài nguyên và đo lường, bằng con số, những gì còn thiếu.
 
 date: "2026-11-30T00:00:00Z"
 lastmod: "2026-11-30T00:00:00Z"
@@ -15,7 +15,7 @@ featured: true
 machine_translated: true
 
 image:
-  caption: 'Danh mục [Renascor](https://pantagrueliste.github.io/renascor/), phiên bản 1.6.0, dữ liệu tính đến ngày 29 tháng 11 năm 2026.'
+  caption: 'Danh mục [Renascor](https://pantagrueliste.github.io/renascor/), phiên bản 1.7.0, dữ liệu tính đến ngày 30 tháng 11 năm 2026.'
   focal_point: "Top"
   placement: 2
   preview_only: false
@@ -39,11 +39,11 @@ Việc số hóa các văn bản thời Phục Hưng đã đi đến đâu, sau 
 
 ## Những con số
 
-Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), dữ liệu tính đến ngày 29 tháng 11 năm 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) lập danh mục 362 nguồn tài nguyên kỹ thuật số bao phủ 71 ngôn ngữ, tạo thành một kho ngữ liệu gồm 224.816 văn bản và 2,19 tỷ từ. Danh mục cũng ghi lại những trường hợp bị từ chối: 85 nguồn tài nguyên bị loại, kèm lý do. Mã nguồn theo giấy phép MIT, dữ liệu theo CC0.
+Renascor ([v1.7.0](https://github.com/Pantagrueliste/renascor), dữ liệu tính đến ngày 30 tháng 11 năm 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) lập danh mục 363 nguồn tài nguyên kỹ thuật số bao phủ 71 ngôn ngữ, tạo thành một kho ngữ liệu gồm 226.228 văn bản và 2,19 tỷ từ. Danh mục cũng ghi lại những trường hợp bị từ chối: 85 nguồn tài nguyên bị loại, kèm lý do. Mã nguồn theo giấy phép MIT, dữ liệu theo CC0.
 
 Ba con số tóm tắt hiện trạng:
 
-- **53 %** số nguồn tài nguyên ở định dạng TEI/XML, định dạng biên tập đọc được bằng máy của ngành nhân văn số;
+- **52 %** số nguồn tài nguyên ở định dạng TEI/XML, định dạng biên tập đọc được bằng máy của ngành nhân văn số;
 - **65 %** cung cấp API hoặc bản sao dữ liệu có thể tải về;
 - **63 %** không có bất kỳ giấy phép mở nào: phần lớn thuộc bản quyền, "hỗn hợp", hoặc hoàn toàn không ghi gì.
 
@@ -75,14 +75,14 @@ Ba điểm nghẽn, được đo lường thay vì chỉ khẳng định:
 
 1. **Giấy phép.** 63 % số nguồn tài nguyên không mở.
 2. **Truy cập bằng máy.** Trong 54 nguồn tài nguyên từ danh bạ EMR được kiểm tra, chỉ 15 có thể đọc hàng loạt. Số còn lại chặn bằng HTTP 403, thử thách Anubis, Cloudflare Turnstile hoặc xác thực: những cơ chế đã được kiểm tra và gọi tên từng cái một.
-3. **Định dạng.** 47 % số nguồn tài nguyên vẫn chỉ ở dạng HTML, không có mã hóa khai thác được.
+3. **Định dạng.** 48 % số nguồn tài nguyên vẫn chỉ ở dạng HTML, không có mã hóa khai thác được.
 
 Thêm vào đó là một thách thức thứ tư: tổng hợp các thực thể có tên mà rất nhiều dự án đã mã hóa một cách riêng lẻ.
 
 ## Tại sao là bây giờ
 
-Vì AI đang phá vỡ rào cản kỹ thuật. Những gì trước đây đòi hỏi một lập trình viên, một xưởng TEI và ngân sách dự án nay nằm trong tầm tay của một nhà nghiên cứu đơn lẻ: không phải bản thân ấn bản phê bình, vốn vẫn là công việc ngữ văn học, mà là dây chuyền tạo ra nó. Do đó trọng tâm chuyển sang việc khám phá, giấy phép và khả năng tương tác: chính xác những gì một danh mục sống cung cấp khi dựa trên một kho ngữ liệu có phiên bản, với một lớp trích xuất đọc được TEI. Từ đó có câu trả lời cho câu hỏi mở đầu: 362 nguồn tài nguyên đã được chẩn đoán, 2,19 tỷ từ, 71 ngôn ngữ, và một bản đồ về những gì còn phải làm.
+Vì AI đang phá vỡ rào cản kỹ thuật. Những gì trước đây đòi hỏi một lập trình viên, một xưởng TEI và ngân sách dự án nay nằm trong tầm tay của một nhà nghiên cứu đơn lẻ: không phải bản thân ấn bản phê bình, vốn vẫn là công việc ngữ văn học, mà là dây chuyền tạo ra nó. Do đó trọng tâm chuyển sang việc khám phá, giấy phép và khả năng tương tác: chính xác những gì một danh mục sống cung cấp khi dựa trên một kho ngữ liệu có phiên bản, với một lớp trích xuất đọc được TEI. Từ đó có câu trả lời cho câu hỏi mở đầu: 363 nguồn tài nguyên đã được chẩn đoán, 2,19 tỷ từ, 71 ngôn ngữ, và một bản đồ về những gì còn phải làm.
 
 Danh mục, kho ngữ liệu và Atlas đều mở: [trang web Renascor](https://pantagrueliste.github.io/renascor/), [dữ liệu trên Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [mã nguồn trên GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Mỗi nguồn tài nguyên bị từ chối đều được ghi lại, và mọi sự chỉnh sửa đều được hoan nghênh.
 
-**Nguồn.** Renascor v1.6.0 (trang web và `data.json`); kho GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; bản dựng Atlas v2.5 (cụm máy Hypatia, St Andrews).
+**Nguồn.** Renascor v1.7.0 (trang web và `data.json`); kho GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-30.v2026.11g.sqlite`; bản dựng Atlas v2.5 (cụm máy Hypatia, St Andrews).

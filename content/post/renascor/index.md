@@ -1,11 +1,11 @@
 ---
 title: "How Far Has the Digitisation of Renaissance Texts Come?"
-subtitle: "362 resources, 71 languages, 2.19 billion words: a stocktaking with Renascor"
+subtitle: "363 resources, 71 languages, 2.19 billion words: a stocktaking with Renascor"
 
 summary: >
   AI is putting the production chain of a digital critical edition within reach of a single researcher, and the number of projects is about to explode. Before that wave arrives,
   we need to know what already exists: in which languages, under which licences, in which formats.
-  Renascor catalogues 362 resources and measures, with figures, what is still missing.
+  Renascor catalogues 363 resources and measures, with figures, what is still missing.
 
 date: "2026-11-30T00:00:00Z"
 lastmod: "2026-11-30T00:00:00Z"
@@ -14,7 +14,7 @@ draft: false
 featured: true
 
 image:
-  caption: 'The [Renascor](https://pantagrueliste.github.io/renascor/) catalogue, version 1.6.0, data as of 29 November 2026.'
+  caption: 'The [Renascor](https://pantagrueliste.github.io/renascor/) catalogue, version 1.7.0, data as of 30 November 2026.'
   focal_point: "Top"
   placement: 2
   preview_only: false
@@ -38,11 +38,11 @@ How far has the digitisation of Renaissance texts come, after decades of digital
 
 ## The figures
 
-Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), data as of 29 November 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) catalogues 362 digital resources covering 71 languages, for a corpus of 224,816 texts and 2.19 billion words. The catalogue also records its rejections: 85 resources set aside, with the reasons. The code is released under the MIT licence, the data under CC0.
+Renascor ([v1.7.0](https://github.com/Pantagrueliste/renascor), data as of 30 November 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) catalogues 363 digital resources covering 71 languages, for a corpus of 226,228 texts and 2.19 billion words. The catalogue also records its rejections: 85 resources set aside, with the reasons. The code is released under the MIT licence, the data under CC0.
 
 Three figures sum up the state of play:
 
-- **53%** of the resources are in TEI/XML, the machine-readable editorial format of the digital humanities;
+- **52%** of the resources are in TEI/XML, the machine-readable editorial format of the digital humanities;
 - **65%** offer an API or a downloadable dump;
 - **63%** have no open licence: most are under copyright, ‘mixed’, or carry no statement at all.
 
@@ -74,14 +74,14 @@ Three bottlenecks, measured rather than asserted:
 
 1. **Licences.** 63% of the resources are not open.
 2. **Machine access.** Of 54 resources from the EMR directory put to the test, only 15 could be read in bulk. The others block with HTTP 403, an Anubis challenge, Cloudflare Turnstile or authentication: mechanisms tested and named one by one.
-3. **Format.** 47% of the resources remain HTML only, with no usable encoding.
+3. **Format.** 48% of the resources remain HTML only, with no usable encoding.
 
 To these a fourth issue is added: aggregating the named entities that so many projects already encode in isolation.
 
 ## Why now
 
-Because AI is breaking the technical lock. What used to require a programmer, a TEI workshop and a project budget is now within reach of a single researcher: not the critical edition itself, which remains philological work, but the chain that produces it. The stakes therefore shift to discovery, licensing and interoperability: exactly what a living catalogue provides when backed by a versioned corpus and an extraction layer that reads the TEI. Hence the answer to the opening question: 362 resources diagnosed, 2.19 billion words, 71 languages, and a map of what remains to be done.
+Because AI is breaking the technical lock. What used to require a programmer, a TEI workshop and a project budget is now within reach of a single researcher: not the critical edition itself, which remains philological work, but the chain that produces it. The stakes therefore shift to discovery, licensing and interoperability: exactly what a living catalogue provides when backed by a versioned corpus and an extraction layer that reads the TEI. Hence the answer to the opening question: 363 resources diagnosed, 2.19 billion words, 71 languages, and a map of what remains to be done.
 
 The catalogue, the corpus and the Atlas are open: [Renascor site](https://pantagrueliste.github.io/renascor/), [data on Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [code on GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Every rejected resource is documented, and corrections are welcome.
 
-**Sources.** Renascor v1.6.0 (site and `data.json`); GitHub repository (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; Atlas build v2.5 (Hypatia cluster, St Andrews).
+**Sources.** Renascor v1.7.0 (site and `data.json`); GitHub repository (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-30.v2026.11g.sqlite`; Atlas build v2.5 (Hypatia cluster, St Andrews).
