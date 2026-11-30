@@ -86,5 +86,3 @@ Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), 29 नवंब�
 सूची, कॉर्पस और Atlas खुले हैं: [Renascor साइट](https://pantagrueliste.github.io/renascor/), [Zenodo पर डेटा (CC0)](https://doi.org/10.5281/zenodo.23345610), [GitHub पर कोड (MIT)](https://github.com/Pantagrueliste/renascor)। हर अस्वीकृत संसाधन का दस्तावेज़ है, और हर सुधार का स्वागत है।
 
 **स्रोत।** Renascor v1.6.0 (साइट और `data.json`); GitHub रिपॉज़िटरी (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; Atlas बिल्ड v2.5 (Hypatia क्लस्टर, St Andrews)।
-
-**स्वीकृत पूर्वाग्रह।** USTC केवल यूरोपीय मुद्रण को, शीर्षकों के अनुसार गिनता है; Renascor कॉर्पस शब्द गिनता है, पांडुलिपियों सहित; USTC की कुछ अनुपस्थितियाँ भाषा कोडिंग के कारण हैं (प्राचीन/आधुनिक ग्रीक, स्कॉट्स/अंग्रेज़ी)।

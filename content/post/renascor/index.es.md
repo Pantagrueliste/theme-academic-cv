@@ -86,5 +86,3 @@ Porque la IA hace saltar el cerrojo técnico. Lo que exigía un informático, un
 El catálogo, el corpus y el Atlas son abiertos: [sitio de Renascor](https://pantagrueliste.github.io/renascor/), [datos en Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [código en GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Cada recurso rechazado está documentado, y toda corrección es bienvenida.
 
 **Fuentes.** Renascor v1.6.0 (sitio y `data.json`); repositorio GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; build Atlas v2.5 (clúster Hypatia, St Andrews).
-
-**Sesgos asumidos.** El USTC solo cuenta la imprenta europea, por títulos; el corpus Renascor cuenta palabras, manuscritos incluidos; algunas ausencias del USTC se deben a la codificación de las lenguas (griego antiguo/moderno, escocés/inglés).

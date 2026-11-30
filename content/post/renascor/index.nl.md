@@ -86,5 +86,3 @@ Omdat AI het technische slot openbreekt. Wat vroeger een programmeur, een TEI-we
 De catalogus, het corpus en de Atlas zijn open: [Renascor-website](https://pantagrueliste.github.io/renascor/), [gegevens op Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [code op GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Elke afgewezen bron is gedocumenteerd, en elke correctie is welkom.
 
 **Bronnen.** Renascor v1.6.0 (website en `data.json`); GitHub-repository (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; Atlas-build v2.5 (Hypatia-cluster, St Andrews).
-
-**Erkende vertekeningen.** De USTC telt alleen Europees drukwerk, per titel; het Renascor-corpus telt woorden, handschriften inbegrepen; enkele lacunes in de USTC zijn te wijten aan de taalcodering (Oud-/Nieuwgrieks, Schots/Engels).

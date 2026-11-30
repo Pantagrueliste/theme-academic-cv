@@ -86,5 +86,3 @@ Perquè la IA fa saltar el pany tècnic. El que exigia un informàtic, un taller
 El catàleg, el corpus i l'Atlas són oberts: [lloc web de Renascor](https://pantagrueliste.github.io/renascor/), [dades a Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [codi a GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Cada recurs rebutjat està documentat, i tota correcció és benvinguda.
 
 **Fonts.** Renascor v1.6.0 (lloc web i `data.json`); repositori GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; build Atlas v2.5 (clúster Hypatia, St Andrews).
-
-**Biaixos assumits.** L'USTC només compta la impremta europea, per títols; el corpus Renascor compta paraules, manuscrits inclosos; algunes absències de l'USTC es deuen a la codificació de les llengües (grec antic/modern, escocès/anglès).

@@ -86,5 +86,3 @@ Renascor（[v1.6.0](https://github.com/Pantagrueliste/renascor)，数据截至 2
 目录、语料库和 Atlas 都是开放的：[Renascor 网站](https://pantagrueliste.github.io/renascor/)、[Zenodo 上的数据（CC0）](https://doi.org/10.5281/zenodo.23345610)、[GitHub 上的代码（MIT）](https://github.com/Pantagrueliste/renascor)。每一项被拒绝的资源都有记录，任何更正都受欢迎。
 
 **来源。** Renascor v1.6.0（网站及 `data.json`）；GitHub 仓库（MIT）；Zenodo（CC0，DOI 10.5281/zenodo.23345610）；`ustc_banded_2026-07-16.csv`（USTC，1450-1700）；`corpus_master.2026-11-28.v2026.11b.sqlite`；Atlas 构建 v2.5（Hypatia 集群，St Andrews）。
-
-**已知偏差。** USTC 只按标题统计欧洲印刷品；Renascor 语料库统计词数，包括手稿；USTC 中的若干缺失源于语言编码方式（古代／现代希腊语，苏格兰语／英语）。

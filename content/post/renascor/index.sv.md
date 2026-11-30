@@ -86,5 +86,3 @@ Därför att AI spränger det tekniska låset. Det som förut krävde en program
 Katalogen, korpusen och Atlasen är öppna: [Renascors webbplats](https://pantagrueliste.github.io/renascor/), [data på Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [kod på GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Varje avvisad resurs är dokumenterad, och alla rättelser är välkomna.
 
 **Källor.** Renascor v1.6.0 (webbplats och `data.json`); GitHub-arkiv (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; Atlas-bygge v2.5 (klustret Hypatia, St Andrews).
-
-**Medvetna snedvridningar.** USTC räknar enbart europeiskt tryck, per titel; Renascor-korpusen räknar ord, handskrifter inräknade; några luckor i USTC beror på språkkodningen (klassisk/nygrekiska, skotska/engelska).

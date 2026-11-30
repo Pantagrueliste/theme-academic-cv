@@ -86,5 +86,3 @@ Bo AI rozsadza techniczną blokadę. To, co wymagało informatyka, warsztatu TEI
 Katalog, korpus i Atlas są otwarte: [strona Renascor](https://pantagrueliste.github.io/renascor/), [dane na Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [kod na GitHubie (MIT)](https://github.com/Pantagrueliste/renascor). Każdy odrzucony zasób jest udokumentowany, a wszelkie poprawki są mile widziane.
 
 **Źródła.** Renascor v1.6.0 (strona i `data.json`); repozytorium GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450–1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; build Atlasu v2.5 (klaster Hypatia, St Andrews).
-
-**Przyjęte przekłamania.** USTC liczy wyłącznie druk europejski, według tytułów; korpus Renascor liczy słowa, w tym rękopisy; kilka braków w USTC wynika z kodowania języków (greka starożytna/nowożytna, scots/angielski).

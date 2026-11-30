@@ -86,5 +86,3 @@ AIが技術的な錠前を壊しつつあるからだ。かつてはプログラ
 カタログ、コーパス、Atlasはオープンである。[Renascorサイト](https://pantagrueliste.github.io/renascor/)、[Zenodo上のデータ（CC0）](https://doi.org/10.5281/zenodo.23345610)、[GitHub上のコード（MIT）](https://github.com/Pantagrueliste/renascor)。却下されたリソースはすべて記録されており、訂正はいつでも歓迎する。
 
 **出典。** Renascor v1.6.0（サイトおよび`data.json`）、GitHubリポジトリ（MIT）、Zenodo（CC0、DOI 10.5281/zenodo.23345610）、`ustc_banded_2026-07-16.csv`（USTC、1450-1700）、`corpus_master.2026-11-28.v2026.11b.sqlite`、Atlasビルドv2.5（Hypatiaクラスター、St Andrews）。
-
-**承知のうえの偏り。** USTCはヨーロッパの印刷物のみをタイトル単位で数える。Renascorコーパスは写本を含めて語数を数える。USTCにおけるいくつかの欠落は言語コードの付け方による（古代／現代ギリシア語、スコットランド語／英語）。

@@ -86,5 +86,3 @@ Perché l'IA fa saltare il blocco tecnico. Ciò che richiedeva un informatico, u
 Il catalogo, il corpus e l'Atlas sono aperti: [sito Renascor](https://pantagrueliste.github.io/renascor/), [dati su Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [codice su GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Ogni risorsa rifiutata è documentata, e ogni correzione è benvenuta.
 
 **Fonti.** Renascor v1.6.0 (sito e `data.json`); repository GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; build Atlas v2.5 (cluster Hypatia, St Andrews).
-
-**Distorsioni dichiarate.** L'USTC conta solo la stampa europea, per titoli; il corpus Renascor conta parole, manoscritti compresi; alcune assenze dell'USTC dipendono dalla codifica delle lingue (greco antico/moderno, scots/inglese).
