@@ -3,7 +3,7 @@ title: "Où en est la numérisation des textes de la Renaissance ?"
 subtitle: "362 ressources, 71 langues, 2,19 milliards de mots : l'état des lieux de Renascor"
 
 summary: >
-  L'IA va bientôt permettre à n'importe quel chercheur de produire une édition critique numérique en un week-end.
+  L'IA met la chaîne de fabrication d'une édition critique numérique à la portée d'un chercheur seul, et le nombre de projets va exploser.
   Avant cette vague, il faut savoir ce qui existe déjà : dans quelles langues, sous quelles licences, dans quels formats.
   Renascor catalogue 362 ressources et mesure, chiffres à l'appui, ce qui manque encore.
 
@@ -80,7 +80,7 @@ S'y ajoute un quatrième enjeu : agréger les entités nommées que tant de proj
 
 ## Pourquoi maintenant
 
-Parce que l'IA fait sauter le verrou technique. Demain, n'importe quel chercheur pourra produire une édition critique numérique en un week-end. L'enjeu se déplace vers la découverte, la licence et l'interopérabilité : exactement ce que fournit un catalogue vivant adossé à un corpus versionné, avec une couche d'extraction qui lit le TEI. D'où la réponse à la question d'ouverture : 362 ressources diagnostiquées, 2,19 milliards de mots, 71 langues, et une carte de ce qui reste à faire.
+Parce que l'IA fait sauter le verrou technique. Ce qui exigeait un informaticien, un atelier TEI et un budget de projet devient accessible à un chercheur seul : non pas l'édition critique elle-même, qui reste un travail philologique, mais sa chaîne de fabrication. L'enjeu se déplace donc vers la découverte, la licence et l'interopérabilité : exactement ce que fournit un catalogue vivant adossé à un corpus versionné, avec une couche d'extraction qui lit le TEI. D'où la réponse à la question d'ouverture : 362 ressources diagnostiquées, 2,19 milliards de mots, 71 langues, et une carte de ce qui reste à faire.
 
 Le catalogue, le corpus et l'Atlas sont ouverts : [site Renascor](https://pantagrueliste.github.io/renascor/), [données sur Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [code sur GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Chaque ressource refusée est documentée, et toute correction est bienvenue.
 

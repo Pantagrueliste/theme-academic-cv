@@ -3,7 +3,7 @@ title: "Hoe ver staat de digitalisering van renaissanceteksten?"
 subtitle: "362 bronnen, 71 talen, 2,19 miljard woorden: de stand van zaken volgens Renascor"
 
 summary: >
-  AI zal het binnenkort elke onderzoeker mogelijk maken om in een weekend een digitale kritische editie te maken.
+  AI brengt de productieketen van een digitale kritische editie binnen bereik van één onderzoeker, en het aantal projecten gaat exploderen.
   Vóór die golf moeten we weten wat er al bestaat: in welke talen, onder welke licenties, in welke formaten.
   Renascor catalogiseert 362 bronnen en meet, met cijfers, wat er nog ontbreekt.
 
@@ -81,7 +81,7 @@ Daar komt een vierde uitdaging bij: het samenbrengen van de benoemde entiteiten 
 
 ## Waarom nu
 
-Omdat AI het technische slot openbreekt. Morgen zal elke onderzoeker in een weekend een digitale kritische editie kunnen maken. De inzet verschuift naar vindbaarheid, licentie en interoperabiliteit: precies wat een levende catalogus biedt, gesteund door een geversioneerd corpus, met een extractielaag die de TEI leest. Vandaar het antwoord op de openingsvraag: 362 gediagnosticeerde bronnen, 2,19 miljard woorden, 71 talen en een kaart van wat er nog te doen staat.
+Omdat AI het technische slot openbreekt. Wat vroeger een programmeur, een TEI-werkplaats en een projectbudget vergde, komt binnen bereik van één onderzoeker: niet de kritische editie zelf, die filologisch werk blijft, maar de keten die haar voortbrengt. De inzet verschuift daarom naar vindbaarheid, licentie en interoperabiliteit: precies wat een levende catalogus biedt, gesteund door een geversioneerd corpus, met een extractielaag die de TEI leest. Vandaar het antwoord op de openingsvraag: 362 gediagnosticeerde bronnen, 2,19 miljard woorden, 71 talen en een kaart van wat er nog te doen staat.
 
 De catalogus, het corpus en de Atlas zijn open: [Renascor-website](https://pantagrueliste.github.io/renascor/), [gegevens op Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [code op GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Elke afgewezen bron is gedocumenteerd, en elke correctie is welkom.
 

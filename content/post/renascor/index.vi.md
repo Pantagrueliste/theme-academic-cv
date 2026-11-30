@@ -3,7 +3,7 @@ title: "Việc số hóa các văn bản thời Phục Hưng đã đi đến đ�
 subtitle: "362 nguồn tài nguyên, 71 ngôn ngữ, 2,19 tỷ từ: bức tranh toàn cảnh của Renascor"
 
 summary: >
-  AI sắp cho phép bất kỳ nhà nghiên cứu nào tạo ra một ấn bản phê bình kỹ thuật số chỉ trong một cuối tuần.
+  AI đang đưa dây chuyền tạo ra một ấn bản phê bình kỹ thuật số vào tầm tay của một nhà nghiên cứu đơn lẻ, và số lượng dự án sắp bùng nổ.
   Trước làn sóng ấy, cần biết những gì đã tồn tại: bằng ngôn ngữ nào, theo giấy phép nào, ở định dạng nào.
   Renascor lập danh mục 362 nguồn tài nguyên và đo lường, bằng con số, những gì còn thiếu.
 
@@ -81,7 +81,7 @@ Thêm vào đó là một thách thức thứ tư: tổng hợp các thực th�
 
 ## Tại sao là bây giờ
 
-Vì AI đang phá vỡ rào cản kỹ thuật. Ngày mai, bất kỳ nhà nghiên cứu nào cũng có thể tạo ra một ấn bản phê bình kỹ thuật số chỉ trong một cuối tuần. Trọng tâm chuyển sang việc khám phá, giấy phép và khả năng tương tác: chính xác những gì một danh mục sống cung cấp khi dựa trên một kho ngữ liệu có phiên bản, với một lớp trích xuất đọc được TEI. Từ đó có câu trả lời cho câu hỏi mở đầu: 362 nguồn tài nguyên đã được chẩn đoán, 2,19 tỷ từ, 71 ngôn ngữ, và một bản đồ về những gì còn phải làm.
+Vì AI đang phá vỡ rào cản kỹ thuật. Những gì trước đây đòi hỏi một lập trình viên, một xưởng TEI và ngân sách dự án nay nằm trong tầm tay của một nhà nghiên cứu đơn lẻ: không phải bản thân ấn bản phê bình, vốn vẫn là công việc ngữ văn học, mà là dây chuyền tạo ra nó. Do đó trọng tâm chuyển sang việc khám phá, giấy phép và khả năng tương tác: chính xác những gì một danh mục sống cung cấp khi dựa trên một kho ngữ liệu có phiên bản, với một lớp trích xuất đọc được TEI. Từ đó có câu trả lời cho câu hỏi mở đầu: 362 nguồn tài nguyên đã được chẩn đoán, 2,19 tỷ từ, 71 ngôn ngữ, và một bản đồ về những gì còn phải làm.
 
 Danh mục, kho ngữ liệu và Atlas đều mở: [trang web Renascor](https://pantagrueliste.github.io/renascor/), [dữ liệu trên Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [mã nguồn trên GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Mỗi nguồn tài nguyên bị từ chối đều được ghi lại, và mọi sự chỉnh sửa đều được hoan nghênh.
 
