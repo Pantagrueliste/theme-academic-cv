@@ -71,7 +71,7 @@ Renascor（[v1.7.0](https://github.com/Pantagrueliste/renascor)，数据截至 2
 
 ## 缺什么，往哪里集中
 
-三个瓶颈，经过测量而非凭空断言：
+三个可测量的瓶颈：
 
 1. **许可。** 63 % 的资源不是开放的。
 2. **机器访问。** 在 EMR 名录中接受检验的 54 项资源里，只有 15 项可以批量读取。其余的以 HTTP 403、Anubis 挑战、Cloudflare Turnstile 或身份验证加以阻拦：这些机制都被逐一测试并点名。

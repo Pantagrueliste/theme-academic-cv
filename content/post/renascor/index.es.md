@@ -71,7 +71,7 @@ Lo digital no refleja, pues, la jerarquía de lo impreso: la redibuja en ambos e
 
 ## Lo que falta, dónde concentrarse
 
-Tres cuellos de botella, medidos en lugar de afirmados:
+Tres cuellos de botella medibles:
 
 1. **Las licencias.** El 63 % de los recursos no es abierto.
 2. **El acceso automático.** De 54 recursos del directorio EMR pasados por la criba, solo 15 eran legibles de forma masiva. Los demás bloquean mediante HTTP 403, desafío Anubis, Cloudflare Turnstile o autenticación: mecanismos probados y nombrados uno por uno.

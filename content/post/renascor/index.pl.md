@@ -71,7 +71,7 @@ Cyfrowość nie odzwierciedla więc hierarchii druku: przerysowuje ją na obu kr
 
 ## Czego brakuje, na czym się skupić
 
-Trzy wąskie gardła, zmierzone, a nie tylko stwierdzone:
+Trzy mierzalne wąskie gardła:
 
 1. **Licencje.** 63 % zasobów nie jest otwartych.
 2. **Dostęp maszynowy.** Spośród 54 prześwietlonych zasobów z katalogu EMR tylko 15 dało się odczytać masowo. Pozostałe blokują przez HTTP 403, wyzwanie Anubis, Cloudflare Turnstile lub uwierzytelnianie: mechanizmy przetestowane i nazwane jeden po drugim.

@@ -71,7 +71,7 @@ El digital no reflecteix, doncs, la jerarquia de l'imprès: la redibuixa als dos
 
 ## Què falta, on concentrar-se
 
-Tres colls d'ampolla, mesurats en lloc d'afirmats:
+Tres colls d'ampolla mesurables:
 
 1. **Les llicències.** El 63 % dels recursos no són oberts.
 2. **L'accés automàtic.** De 54 recursos del directori EMR passats pel sedàs, només 15 eren llegibles en massa. Els altres bloquegen amb HTTP 403, repte Anubis, Cloudflare Turnstile o autenticació: mecanismes provats i anomenats un per un.

@@ -71,7 +71,7 @@ Das Digitale spiegelt also nicht die Hierarchie des Buchdrucks wider: Es zeichne
 
 ## Was fehlt, und worauf man sich konzentrieren sollte
 
-Drei Engpässe, gemessen statt behauptet:
+Drei messbare Engpässe:
 
 1. **Die Lizenzen.** 63 % der Ressourcen sind nicht offen.
 2. **Der maschinelle Zugang.** Von 54 geprüften Ressourcen aus dem EMR-Verzeichnis ließen sich nur 15 massenhaft lesen. Die anderen blockieren mit HTTP 403, einer Anubis-Prüfung, Cloudflare Turnstile oder einer Authentifizierung: Mechanismen, einer nach dem anderen getestet und benannt.

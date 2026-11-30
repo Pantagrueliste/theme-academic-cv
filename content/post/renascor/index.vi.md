@@ -71,7 +71,7 @@ Vậy nên kỹ thuật số không phản chiếu thứ bậc của ấn phẩm
 
 ## Những gì còn thiếu, nên tập trung vào đâu
 
-Ba điểm nghẽn, được đo lường thay vì chỉ khẳng định:
+Ba điểm nghẽn có thể đo lường:
 
 1. **Giấy phép.** 63 % số nguồn tài nguyên không mở.
 2. **Truy cập bằng máy.** Trong 54 nguồn tài nguyên từ danh bạ EMR được kiểm tra, chỉ 15 có thể đọc hàng loạt. Số còn lại chặn bằng HTTP 403, thử thách Anubis, Cloudflare Turnstile hoặc xác thực: những cơ chế đã được kiểm tra và gọi tên từng cái một.
