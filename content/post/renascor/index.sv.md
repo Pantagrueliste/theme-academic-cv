@@ -71,7 +71,7 @@ Det digitala speglar alltså inte tryckets hierarki: det ritar om den i båda ä
 
 ## Vad som saknas, och var insatserna bör läggas
 
-Tre flaskhalsar, uppmätta snarare än påstådda:
+Tre mätbara flaskhalsar:
 
 1. **Licenserna.** 63 % av resurserna är inte öppna.
 2. **Maskinåtkomsten.** Av 54 granskade resurser ur EMR-katalogen kunde bara 15 läsas i stor skala. De övriga blockerar med HTTP 403, Anubis-utmaning, Cloudflare Turnstile eller autentisering: mekanismer som testats och namngetts en i taget.

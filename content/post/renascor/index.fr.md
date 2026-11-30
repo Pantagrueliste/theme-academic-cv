@@ -70,7 +70,7 @@ Le numérique ne reflète donc pas la hiérarchie de l'imprimé : il la redessin
 
 ## Ce qui manque, où concentrer
 
-Trois goulots d'étranglement, mesurés plutôt qu'affirmés :
+Trois goulots d'étranglement mesurables :
 
 1. **Les licences.** 63 % des ressources ne sont pas ouvertes.
 2. **L'accès machine.** Sur 54 ressources de l'annuaire EMR passées au crible, 15 seulement étaient lisibles en masse. Les autres bloquent par HTTP 403, défi Anubis, Cloudflare Turnstile ou authentification : mécanismes testés et nommés un par un.

@@ -71,7 +71,7 @@ O digital não reflete, portanto, a hierarquia do impresso: redesenha-a nas duas
 
 ## O que falta, onde concentrar
 
-Três estrangulamentos, medidos em vez de afirmados:
+Três estrangulamentos mensuráveis:
 
 1. **As licenças.** 63 % dos recursos não são abertos.
 2. **O acesso por máquina.** De 54 recursos do diretório EMR passados a pente fino, apenas 15 eram legíveis em massa. Os outros bloqueiam por HTTP 403, desafio Anubis, Cloudflare Turnstile ou autenticação: mecanismos testados e nomeados um a um.

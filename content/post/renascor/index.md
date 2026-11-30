@@ -70,7 +70,7 @@ Digitisation therefore does not mirror the hierarchy of print: it redraws it at 
 
 ## What is missing, and where to concentrate
 
-Three bottlenecks, measured rather than asserted:
+Three measurable bottlenecks:
 
 1. **Licences.** 63% of the resources are not open.
 2. **Machine access.** Of 54 resources from the EMR directory put to the test, only 15 could be read in bulk. The others block with HTTP 403, an Anubis challenge, Cloudflare Turnstile or authentication: mechanisms tested and named one by one.

@@ -71,7 +71,7 @@ Il digitale non riflette dunque la gerarchia della stampa: la ridisegna alle due
 
 ## Che cosa manca, dove concentrarsi
 
-Tre colli di bottiglia, misurati anziché affermati:
+Tre colli di bottiglia misurabili:
 
 1. **Le licenze.** Il 63 % delle risorse non è aperto.
 2. **L'accesso automatico.** Su 54 risorse della directory EMR passate al vaglio, solo 15 erano leggibili in massa. Le altre bloccano con HTTP 403, sfida Anubis, Cloudflare Turnstile o autenticazione: meccanismi testati e nominati uno per uno.

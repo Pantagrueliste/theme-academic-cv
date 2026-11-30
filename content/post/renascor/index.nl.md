@@ -71,7 +71,7 @@ Het digitale weerspiegelt dus niet de hiërarchie van het drukwerk: het herteken
 
 ## Wat ontbreekt, waar te concentreren
 
-Drie knelpunten, gemeten in plaats van beweerd:
+Drie meetbare knelpunten:
 
 1. **De licenties.** 63 % van de bronnen is niet open.
 2. **De machinetoegang.** Van 54 doorgelichte bronnen uit de EMR-directory waren er slechts 15 in bulk leesbaar. De andere blokkeren met HTTP 403, een Anubis-uitdaging, Cloudflare Turnstile of authenticatie: mechanismen die één voor één getest en benoemd zijn.
