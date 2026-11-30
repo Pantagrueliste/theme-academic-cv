@@ -3,7 +3,7 @@ title: "A che punto è la digitalizzazione dei testi del Rinascimento?"
 subtitle: "362 risorse, 71 lingue, 2,19 miliardi di parole: lo stato dell'arte secondo Renascor"
 
 summary: >
-  L'IA permetterà presto a qualsiasi ricercatore di produrre un'edizione critica digitale in un fine settimana.
+  L'IA mette la catena di produzione di un'edizione critica digitale alla portata di un ricercatore solo, e il numero di progetti esploderà.
   Prima di quest'ondata, bisogna sapere che cosa esiste già: in quali lingue, con quali licenze, in quali formati.
   Renascor cataloga 362 risorse e misura, cifre alla mano, ciò che ancora manca.
 
@@ -81,7 +81,7 @@ Vi si aggiunge una quarta sfida: aggregare le entità nominate che tanti progett
 
 ## Perché adesso
 
-Perché l'IA fa saltare il blocco tecnico. Domani, qualsiasi ricercatore potrà produrre un'edizione critica digitale in un fine settimana. La posta in gioco si sposta verso la scoperta, la licenza e l'interoperabilità: esattamente ciò che fornisce un catalogo vivo appoggiato a un corpus versionato, con uno strato di estrazione che legge il TEI. Da qui la risposta alla domanda iniziale: 362 risorse diagnosticate, 2,19 miliardi di parole, 71 lingue e una mappa di ciò che resta da fare.
+Perché l'IA fa saltare il blocco tecnico. Ciò che richiedeva un informatico, un laboratorio TEI e un budget di progetto diventa accessibile a un ricercatore solo: non l'edizione critica in sé, che resta un lavoro filologico, ma la sua catena di produzione. La posta in gioco si sposta dunque verso la scoperta, la licenza e l'interoperabilità: esattamente ciò che fornisce un catalogo vivo appoggiato a un corpus versionato, con uno strato di estrazione che legge il TEI. Da qui la risposta alla domanda iniziale: 362 risorse diagnosticate, 2,19 miliardi di parole, 71 lingue e una mappa di ciò che resta da fare.
 
 Il catalogo, il corpus e l'Atlas sono aperti: [sito Renascor](https://pantagrueliste.github.io/renascor/), [dati su Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [codice su GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Ogni risorsa rifiutata è documentata, e ogni correzione è benvenuta.
 

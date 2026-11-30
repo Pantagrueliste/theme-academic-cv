@@ -3,7 +3,7 @@ title: "Na jakim etapie jest cyfryzacja tekstów renesansowych?"
 subtitle: "362 zasoby, 71 języków, 2,19 miliarda słów: bilans Renascor"
 
 summary: >
-  Sztuczna inteligencja wkrótce pozwoli każdemu badaczowi przygotować cyfrową edycję krytyczną w jeden weekend.
+  Sztuczna inteligencja oddaje łańcuch wytwarzania cyfrowej edycji krytycznej w ręce pojedynczego badacza, a liczba projektów zaraz eksploduje.
   Zanim nadejdzie ta fala, trzeba wiedzieć, co już istnieje: w jakich językach, na jakich licencjach, w jakich formatach.
   Renascor kataloguje 362 zasoby i mierzy, w liczbach, czego wciąż brakuje.
 
@@ -81,7 +81,7 @@ Dochodzi do tego czwarte wyzwanie: zagregowanie nazwanych encji, które tak wiel
 
 ## Dlaczego teraz
 
-Bo AI rozsadza techniczną blokadę. Jutro każdy badacz będzie mógł przygotować cyfrową edycję krytyczną w jeden weekend. Stawka przesuwa się ku odkrywalności, licencjom i interoperacyjności: dokładnie temu, co zapewnia żywy katalog oparty na wersjonowanym korpusie, z warstwą ekstrakcji czytającą TEI. Stąd odpowiedź na pytanie postawione na wstępie: 362 zdiagnozowane zasoby, 2,19 miliarda słów, 71 języków i mapa tego, co pozostaje do zrobienia.
+Bo AI rozsadza techniczną blokadę. To, co wymagało informatyka, warsztatu TEI i budżetu projektowego, staje się dostępne dla pojedynczego badacza: nie sama edycja krytyczna, która pozostaje pracą filologiczną, lecz łańcuch jej wytwarzania. Stawka przesuwa się zatem ku odkrywalności, licencjom i interoperacyjności: dokładnie temu, co zapewnia żywy katalog oparty na wersjonowanym korpusie, z warstwą ekstrakcji czytającą TEI. Stąd odpowiedź na pytanie postawione na wstępie: 362 zdiagnozowane zasoby, 2,19 miliarda słów, 71 języków i mapa tego, co pozostaje do zrobienia.
 
 Katalog, korpus i Atlas są otwarte: [strona Renascor](https://pantagrueliste.github.io/renascor/), [dane na Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [kod na GitHubie (MIT)](https://github.com/Pantagrueliste/renascor). Każdy odrzucony zasób jest udokumentowany, a wszelkie poprawki są mile widziane.
 

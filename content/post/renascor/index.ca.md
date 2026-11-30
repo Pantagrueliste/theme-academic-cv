@@ -3,7 +3,7 @@ title: "On és la digitalització dels textos del Renaixement?"
 subtitle: "362 recursos, 71 llengües, 2.190 milions de paraules: el balanç de Renascor"
 
 summary: >
-  La IA permetrà aviat a qualsevol investigador produir una edició crítica digital en un cap de setmana.
+  La IA posa la cadena de fabricació d'una edició crítica digital a l'abast d'un investigador sol, i el nombre de projectes explotarà.
   Abans d'aquesta onada, cal saber què existeix ja: en quines llengües, sota quines llicències, en quins formats.
   Renascor cataloga 362 recursos i mesura, amb xifres, el que encara falta.
 
@@ -81,7 +81,7 @@ S'hi afegeix un quart repte: agregar les entitats nomenades que tants projectes 
 
 ## Per què ara
 
-Perquè la IA fa saltar el pany tècnic. Demà, qualsevol investigador podrà produir una edició crítica digital en un cap de setmana. El que està en joc es desplaça cap a la descoberta, la llicència i la interoperabilitat: exactament el que proporciona un catàleg viu recolzat en un corpus versionat, amb una capa d'extracció que llegeix el TEI. D'aquí la resposta a la pregunta inicial: 362 recursos diagnosticats, 2.190 milions de paraules, 71 llengües i un mapa del que queda per fer.
+Perquè la IA fa saltar el pany tècnic. El que exigia un informàtic, un taller TEI i un pressupost de projecte esdevé accessible a un investigador sol: no pas l'edició crítica en si, que continua sent una feina filològica, sinó la seva cadena de fabricació. El que està en joc es desplaça, doncs, cap a la descoberta, la llicència i la interoperabilitat: exactament el que proporciona un catàleg viu recolzat en un corpus versionat, amb una capa d'extracció que llegeix el TEI. D'aquí la resposta a la pregunta inicial: 362 recursos diagnosticats, 2.190 milions de paraules, 71 llengües i un mapa del que queda per fer.
 
 El catàleg, el corpus i l'Atlas són oberts: [lloc web de Renascor](https://pantagrueliste.github.io/renascor/), [dades a Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [codi a GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Cada recurs rebutjat està documentat, i tota correcció és benvinguda.
 

@@ -3,7 +3,7 @@ title: "Wie weit ist die Digitalisierung der Renaissance-Texte?"
 subtitle: "362 Ressourcen, 71 Sprachen, 2,19 Milliarden Wörter: eine Bestandsaufnahme mit Renascor"
 
 summary: >
-  KI wird es bald jeder Forscherin und jedem Forscher erlauben, an einem Wochenende eine digitale kritische Edition zu erstellen.
+  KI bringt die Produktionskette einer digitalen kritischen Edition in die Reichweite einzelner Forschender, und die Zahl der Projekte wird explodieren.
   Bevor diese Welle kommt, muss man wissen, was bereits existiert: in welchen Sprachen, unter welchen Lizenzen, in welchen Formaten.
   Renascor katalogisiert 362 Ressourcen und misst mit Zahlen, was noch fehlt.
 
@@ -81,7 +81,7 @@ Hinzu kommt ein viertes Anliegen: die benannten Entitäten zusammenzuführen, di
 
 ## Warum jetzt
 
-Weil KI die technische Sperre sprengt. Morgen wird jede Forscherin und jeder Forscher an einem Wochenende eine digitale kritische Edition erstellen können. Der Einsatz verlagert sich auf Auffindbarkeit, Lizenz und Interoperabilität: genau das, was ein lebendiger Katalog liefert, der sich auf ein versioniertes Korpus stützt, mit einer Extraktionsschicht, die das TEI liest. Daher die Antwort auf die Eingangsfrage: 362 diagnostizierte Ressourcen, 2,19 Milliarden Wörter, 71 Sprachen und eine Karte dessen, was noch zu tun bleibt.
+Weil KI die technische Sperre sprengt. Was früher einen Informatiker, eine TEI-Werkstatt und ein Projektbudget erforderte, wird für eine einzelne Forscherin oder einen einzelnen Forscher erreichbar: nicht die kritische Edition selbst, die philologische Arbeit bleibt, sondern ihre Produktionskette. Der Einsatz verlagert sich daher auf Auffindbarkeit, Lizenz und Interoperabilität: genau das, was ein lebendiger Katalog liefert, der sich auf ein versioniertes Korpus stützt, mit einer Extraktionsschicht, die das TEI liest. Daher die Antwort auf die Eingangsfrage: 362 diagnostizierte Ressourcen, 2,19 Milliarden Wörter, 71 Sprachen und eine Karte dessen, was noch zu tun bleibt.
 
 Katalog, Korpus und Atlas sind offen: [Renascor-Website](https://pantagrueliste.github.io/renascor/), [Daten auf Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [Code auf GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Jede abgelehnte Ressource ist dokumentiert, und jede Korrektur ist willkommen.
 

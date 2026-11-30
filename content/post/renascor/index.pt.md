@@ -3,7 +3,7 @@ title: "Em que ponto está a digitalização dos textos do Renascimento?"
 subtitle: "362 recursos, 71 línguas, 2,19 mil milhões de palavras: o balanço de Renascor"
 
 summary: >
-  A IA permitirá em breve a qualquer investigador produzir uma edição crítica digital num fim de semana.
+  A IA põe a cadeia de produção de uma edição crítica digital ao alcance de um investigador sozinho, e o número de projetos vai explodir.
   Antes dessa vaga, é preciso saber o que já existe: em que línguas, sob que licenças, em que formatos.
   Renascor cataloga 362 recursos e mede, com números, o que ainda falta.
 
@@ -81,7 +81,7 @@ Junta-se um quarto desafio: agregar as entidades nomeadas que tantos projetos j�
 
 ## Porquê agora
 
-Porque a IA faz saltar o bloqueio técnico. Amanhã, qualquer investigador poderá produzir uma edição crítica digital num fim de semana. O que está em jogo desloca-se para a descoberta, a licença e a interoperabilidade: exatamente o que fornece um catálogo vivo apoiado num corpus versionado, com uma camada de extração que lê o TEI. Daí a resposta à pergunta inicial: 362 recursos diagnosticados, 2,19 mil milhões de palavras, 71 línguas e um mapa do que falta fazer.
+Porque a IA faz saltar o bloqueio técnico. O que exigia um informático, uma oficina TEI e um orçamento de projeto torna-se acessível a um investigador sozinho: não a edição crítica em si, que continua a ser um trabalho filológico, mas a sua cadeia de produção. O que está em jogo desloca-se, portanto, para a descoberta, a licença e a interoperabilidade: exatamente o que fornece um catálogo vivo apoiado num corpus versionado, com uma camada de extração que lê o TEI. Daí a resposta à pergunta inicial: 362 recursos diagnosticados, 2,19 mil milhões de palavras, 71 línguas e um mapa do que falta fazer.
 
 O catálogo, o corpus e o Atlas são abertos: [sítio de Renascor](https://pantagrueliste.github.io/renascor/), [dados no Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [código no GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Cada recurso recusado está documentado, e toda a correção é bem-vinda.
 

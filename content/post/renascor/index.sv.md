@@ -3,7 +3,7 @@ title: "Hur långt har digitaliseringen av renässansens texter kommit?"
 subtitle: "362 resurser, 71 språk, 2,19 miljarder ord: en lägesbild med Renascor"
 
 summary: >
-  AI kommer snart att låta vilken forskare som helst ta fram en digital kritisk utgåva på en helg.
+  AI gör produktionskedjan för en digital kritisk utgåva nåbar för en enskild forskare, och antalet projekt kommer att explodera.
   Innan den vågen kommer måste vi veta vad som redan finns: på vilka språk, under vilka licenser, i vilka format.
   Renascor katalogiserar 362 resurser och mäter, med siffror, vad som fortfarande saknas.
 
@@ -81,7 +81,7 @@ Till detta kommer en fjärde fråga: att aggregera de namngivna entiteter som s�
 
 ## Varför nu
 
-Därför att AI spränger det tekniska låset. I morgon kommer vilken forskare som helst att kunna ta fram en digital kritisk utgåva på en helg. Det som står på spel förskjuts mot upptäckbarhet, licens och interoperabilitet: precis vad en levande katalog erbjuder när den vilar på en versionshanterad korpus, med ett extraktionslager som läser TEI. Därav svaret på inledningsfrågan: 362 diagnostiserade resurser, 2,19 miljarder ord, 71 språk och en karta över vad som återstår att göra.
+Därför att AI spränger det tekniska låset. Det som förut krävde en programmerare, en TEI-verkstad och en projektbudget blir nåbart för en enskild forskare: inte den kritiska utgåvan själv, som förblir ett filologiskt arbete, utan kedjan som framställer den. Det som står på spel förskjuts därför mot upptäckbarhet, licens och interoperabilitet: precis vad en levande katalog erbjuder när den vilar på en versionshanterad korpus, med ett extraktionslager som läser TEI. Därav svaret på inledningsfrågan: 362 diagnostiserade resurser, 2,19 miljarder ord, 71 språk och en karta över vad som återstår att göra.
 
 Katalogen, korpusen och Atlasen är öppna: [Renascors webbplats](https://pantagrueliste.github.io/renascor/), [data på Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [kod på GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Varje avvisad resurs är dokumenterad, och alla rättelser är välkomna.
 

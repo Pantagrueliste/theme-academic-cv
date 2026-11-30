@@ -3,7 +3,7 @@ title: "How Far Has the Digitisation of Renaissance Texts Come?"
 subtitle: "362 resources, 71 languages, 2.19 billion words: a stocktaking with Renascor"
 
 summary: >
-  AI will soon let any researcher produce a digital critical edition in a weekend. Before that wave arrives,
+  AI is putting the production chain of a digital critical edition within reach of a single researcher, and the number of projects is about to explode. Before that wave arrives,
   we need to know what already exists: in which languages, under which licences, in which formats.
   Renascor catalogues 362 resources and measures, with figures, what is still missing.
 
@@ -80,7 +80,7 @@ To these a fourth issue is added: aggregating the named entities that so many pr
 
 ## Why now
 
-Because AI is breaking the technical lock. Tomorrow, any researcher will be able to produce a digital critical edition in a weekend. The stakes shift to discovery, licensing and interoperability: exactly what a living catalogue provides when backed by a versioned corpus and an extraction layer that reads the TEI. Hence the answer to the opening question: 362 resources diagnosed, 2.19 billion words, 71 languages, and a map of what remains to be done.
+Because AI is breaking the technical lock. What used to require a programmer, a TEI workshop and a project budget is now within reach of a single researcher: not the critical edition itself, which remains philological work, but the chain that produces it. The stakes therefore shift to discovery, licensing and interoperability: exactly what a living catalogue provides when backed by a versioned corpus and an extraction layer that reads the TEI. Hence the answer to the opening question: 362 resources diagnosed, 2.19 billion words, 71 languages, and a map of what remains to be done.
 
 The catalogue, the corpus and the Atlas are open: [Renascor site](https://pantagrueliste.github.io/renascor/), [data on Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [code on GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Every rejected resource is documented, and corrections are welcome.
 
