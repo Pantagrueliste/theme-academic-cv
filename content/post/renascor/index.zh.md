@@ -1,11 +1,11 @@
 ---
 title: "文艺复兴文本的数字化进展到了哪一步？"
-subtitle: "362 项资源、71 种语言、21.9 亿词：Renascor 的现状盘点"
+subtitle: "363 项资源、71 种语言、21.9 亿词：Renascor 的现状盘点"
 
 summary: >
   人工智能正把数字校勘本的制作流程交到单个研究者手中，项目数量即将激增。
   在这股浪潮到来之前，我们需要知道已有什么：用的是哪些语言、哪些许可协议、哪些格式。
-  Renascor 编目了 362 项资源，并用数据衡量仍然缺少什么。
+  Renascor 编目了 363 项资源，并用数据衡量仍然缺少什么。
 
 date: "2026-11-30T00:00:00Z"
 lastmod: "2026-11-30T00:00:00Z"
@@ -15,7 +15,7 @@ featured: true
 machine_translated: true
 
 image:
-  caption: '[Renascor](https://pantagrueliste.github.io/renascor/) 目录，版本 1.6.0，数据截至 2026 年 11 月 29 日。'
+  caption: '[Renascor](https://pantagrueliste.github.io/renascor/) 目录，版本 1.7.0，数据截至 2026 年 11 月 30 日。'
   focal_point: "Top"
   placement: 2
   preview_only: false
@@ -39,11 +39,11 @@ categories:
 
 ## 数字说话
 
-Renascor（[v1.6.0](https://github.com/Pantagrueliste/renascor)，数据截至 2026 年 11 月 29 日，[DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)）编目了 362 项数字资源，覆盖 71 种语言，语料库共计 224,816 篇文本、21.9 亿词。目录也记录了它的拒绝：85 项被排除的资源，附有理由。代码以 MIT 许可发布，数据以 CC0 发布。
+Renascor（[v1.7.0](https://github.com/Pantagrueliste/renascor)，数据截至 2026 年 11 月 30 日，[DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)）编目了 363 项数字资源，覆盖 71 种语言，语料库共计 226,228 篇文本、21.9 亿词。目录也记录了它的拒绝：85 项被排除的资源，附有理由。代码以 MIT 许可发布，数据以 CC0 发布。
 
 三个数字概括了现状：
 
-- **53 %** 的资源采用 TEI/XML，即数字人文领域机器可读的编校格式；
+- **52 %** 的资源采用 TEI/XML，即数字人文领域机器可读的编校格式；
 - **65 %** 提供 API 或可下载的数据转储；
 - **63 %** 没有任何开放许可：大多数受版权保护，或为"混合"状态，或根本没有任何说明。
 
@@ -75,14 +75,14 @@ Renascor（[v1.6.0](https://github.com/Pantagrueliste/renascor)，数据截至 2
 
 1. **许可。** 63 % 的资源不是开放的。
 2. **机器访问。** 在 EMR 名录中接受检验的 54 项资源里，只有 15 项可以批量读取。其余的以 HTTP 403、Anubis 挑战、Cloudflare Turnstile 或身份验证加以阻拦：这些机制都被逐一测试并点名。
-3. **格式。** 47 % 的资源仍然只有 HTML，没有可用的编码。
+3. **格式。** 48 % 的资源仍然只有 HTML，没有可用的编码。
 
 此外还有第四个课题：汇聚那么多项目已经各自孤立编码的命名实体。
 
 ## 为什么是现在
 
-因为人工智能正在撬开技术之锁。过去需要一名程序员、一个 TEI 工作坊和一笔项目经费的事，如今单个研究者也能做到：不是校勘本本身，那仍是文献学的工作，而是制作它的流程。因此关键转向了可发现性、许可与互操作性：这恰恰是一个活的目录所能提供的，它背靠一个有版本管理的语料库，并配有能读取 TEI 的抽取层。由此便有了对开篇问题的回答：362 项经过诊断的资源、21.9 亿词、71 种语言，以及一张标明尚待完成之事的地图。
+因为人工智能正在撬开技术之锁。过去需要一名程序员、一个 TEI 工作坊和一笔项目经费的事，如今单个研究者也能做到：不是校勘本本身，那仍是文献学的工作，而是制作它的流程。因此关键转向了可发现性、许可与互操作性：这恰恰是一个活的目录所能提供的，它背靠一个有版本管理的语料库，并配有能读取 TEI 的抽取层。由此便有了对开篇问题的回答：363 项经过诊断的资源、21.9 亿词、71 种语言，以及一张标明尚待完成之事的地图。
 
 目录、语料库和 Atlas 都是开放的：[Renascor 网站](https://pantagrueliste.github.io/renascor/)、[Zenodo 上的数据（CC0）](https://doi.org/10.5281/zenodo.23345610)、[GitHub 上的代码（MIT）](https://github.com/Pantagrueliste/renascor)。每一项被拒绝的资源都有记录，任何更正都受欢迎。
 
-**来源。** Renascor v1.6.0（网站及 `data.json`）；GitHub 仓库（MIT）；Zenodo（CC0，DOI 10.5281/zenodo.23345610）；`ustc_banded_2026-07-16.csv`（USTC，1450-1700）；`corpus_master.2026-11-28.v2026.11b.sqlite`；Atlas 构建 v2.5（Hypatia 集群，St Andrews）。
+**来源。** Renascor v1.7.0（网站及 `data.json`）；GitHub 仓库（MIT）；Zenodo（CC0，DOI 10.5281/zenodo.23345610）；`ustc_banded_2026-07-16.csv`（USTC，1450-1700）；`corpus_master.2026-11-30.v2026.11g.sqlite`；Atlas 构建 v2.5（Hypatia 集群，St Andrews）。

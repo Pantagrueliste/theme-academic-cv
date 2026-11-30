@@ -1,11 +1,11 @@
 ---
 title: "On és la digitalització dels textos del Renaixement?"
-subtitle: "362 recursos, 71 llengües, 2.190 milions de paraules: el balanç de Renascor"
+subtitle: "363 recursos, 71 llengües, 2.190 milions de paraules: el balanç de Renascor"
 
 summary: >
   La IA posa la cadena de fabricació d'una edició crítica digital a l'abast d'un investigador sol, i el nombre de projectes explotarà.
   Abans d'aquesta onada, cal saber què existeix ja: en quines llengües, sota quines llicències, en quins formats.
-  Renascor cataloga 362 recursos i mesura, amb xifres, el que encara falta.
+  Renascor cataloga 363 recursos i mesura, amb xifres, el que encara falta.
 
 date: "2026-11-30T00:00:00Z"
 lastmod: "2026-11-30T00:00:00Z"
@@ -15,7 +15,7 @@ featured: true
 machine_translated: true
 
 image:
-  caption: 'El catàleg [Renascor](https://pantagrueliste.github.io/renascor/), versió 1.6.0, dades a 29 de novembre de 2026.'
+  caption: 'El catàleg [Renascor](https://pantagrueliste.github.io/renascor/), versió 1.7.0, dades a 30 de novembre de 2026.'
   focal_point: "Top"
   placement: 2
   preview_only: false
@@ -39,11 +39,11 @@ On és la digitalització dels textos del Renaixement, després de dècades de p
 
 ## El balanç en xifres
 
-Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), dades a 29 de novembre de 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) cataloga 362 recursos digitals que cobreixen 71 llengües, per a un corpus de 224.816 textos i 2.190 milions de paraules. El catàleg documenta també els seus rebutjos: 85 recursos descartats, amb les raons. El codi és sota llicència MIT; les dades, sota CC0.
+Renascor ([v1.7.0](https://github.com/Pantagrueliste/renascor), dades a 30 de novembre de 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) cataloga 363 recursos digitals que cobreixen 71 llengües, per a un corpus de 226.228 textos i 2.190 milions de paraules. El catàleg documenta també els seus rebutjos: 85 recursos descartats, amb les raons. El codi és sota llicència MIT; les dades, sota CC0.
 
 Tres xifres resumeixen l'estat de la qüestió:
 
-- el **53 %** dels recursos són en TEI/XML, el format d'edició llegible per màquina de les humanitats digitals;
+- el **52 %** dels recursos són en TEI/XML, el format d'edició llegible per màquina de les humanitats digitals;
 - el **65 %** ofereixen una API o un bolcat descarregable;
 - el **63 %** no tenen cap llicència oberta: la majoria són sota copyright, «mixtes» o sense cap menció.
 
@@ -75,14 +75,14 @@ Tres colls d'ampolla, mesurats en lloc d'afirmats:
 
 1. **Les llicències.** El 63 % dels recursos no són oberts.
 2. **L'accés automàtic.** De 54 recursos del directori EMR passats pel sedàs, només 15 eren llegibles en massa. Els altres bloquegen amb HTTP 403, repte Anubis, Cloudflare Turnstile o autenticació: mecanismes provats i anomenats un per un.
-3. **El format.** El 47 % dels recursos continuen en HTML sol, sense codificació aprofitable.
+3. **El format.** El 48 % dels recursos continuen en HTML sol, sense codificació aprofitable.
 
 S'hi afegeix un quart repte: agregar les entitats nomenades que tants projectes ja codifiquen de manera aïllada.
 
 ## Per què ara
 
-Perquè la IA fa saltar el pany tècnic. El que exigia un informàtic, un taller TEI i un pressupost de projecte esdevé accessible a un investigador sol: no pas l'edició crítica en si, que continua sent una feina filològica, sinó la seva cadena de fabricació. El que està en joc es desplaça, doncs, cap a la descoberta, la llicència i la interoperabilitat: exactament el que proporciona un catàleg viu recolzat en un corpus versionat, amb una capa d'extracció que llegeix el TEI. D'aquí la resposta a la pregunta inicial: 362 recursos diagnosticats, 2.190 milions de paraules, 71 llengües i un mapa del que queda per fer.
+Perquè la IA fa saltar el pany tècnic. El que exigia un informàtic, un taller TEI i un pressupost de projecte esdevé accessible a un investigador sol: no pas l'edició crítica en si, que continua sent una feina filològica, sinó la seva cadena de fabricació. El que està en joc es desplaça, doncs, cap a la descoberta, la llicència i la interoperabilitat: exactament el que proporciona un catàleg viu recolzat en un corpus versionat, amb una capa d'extracció que llegeix el TEI. D'aquí la resposta a la pregunta inicial: 363 recursos diagnosticats, 2.190 milions de paraules, 71 llengües i un mapa del que queda per fer.
 
 El catàleg, el corpus i l'Atlas són oberts: [lloc web de Renascor](https://pantagrueliste.github.io/renascor/), [dades a Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [codi a GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Cada recurs rebutjat està documentat, i tota correcció és benvinguda.
 
-**Fonts.** Renascor v1.6.0 (lloc web i `data.json`); repositori GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; build Atlas v2.5 (clúster Hypatia, St Andrews).
+**Fonts.** Renascor v1.7.0 (lloc web i `data.json`); repositori GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-30.v2026.11g.sqlite`; build Atlas v2.5 (clúster Hypatia, St Andrews).

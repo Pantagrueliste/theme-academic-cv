@@ -1,11 +1,11 @@
 ---
 title: "A che punto è la digitalizzazione dei testi del Rinascimento?"
-subtitle: "362 risorse, 71 lingue, 2,19 miliardi di parole: lo stato dell'arte secondo Renascor"
+subtitle: "363 risorse, 71 lingue, 2,19 miliardi di parole: lo stato dell'arte secondo Renascor"
 
 summary: >
   L'IA mette la catena di produzione di un'edizione critica digitale alla portata di un ricercatore solo, e il numero di progetti esploderà.
   Prima di quest'ondata, bisogna sapere che cosa esiste già: in quali lingue, con quali licenze, in quali formati.
-  Renascor cataloga 362 risorse e misura, cifre alla mano, ciò che ancora manca.
+  Renascor cataloga 363 risorse e misura, cifre alla mano, ciò che ancora manca.
 
 date: "2026-11-30T00:00:00Z"
 lastmod: "2026-11-30T00:00:00Z"
@@ -15,7 +15,7 @@ featured: true
 machine_translated: true
 
 image:
-  caption: 'Il catalogo [Renascor](https://pantagrueliste.github.io/renascor/), versione 1.6.0, dati al 29 novembre 2026.'
+  caption: 'Il catalogo [Renascor](https://pantagrueliste.github.io/renascor/), versione 1.7.0, dati al 30 novembre 2026.'
   focal_point: "Top"
   placement: 2
   preview_only: false
@@ -39,11 +39,11 @@ A che punto è la digitalizzazione dei testi del Rinascimento, dopo decenni di p
 
 ## Il bilancio in cifre
 
-Renascor ([v1.6.0](https://github.com/Pantagrueliste/renascor), dati al 29 novembre 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) cataloga 362 risorse digitali che coprono 71 lingue, per un corpus di 224.816 testi e 2,19 miliardi di parole. Il catalogo documenta anche i suoi rifiuti: 85 risorse scartate, con le ragioni. Il codice è sotto licenza MIT, i dati sotto CC0.
+Renascor ([v1.7.0](https://github.com/Pantagrueliste/renascor), dati al 30 novembre 2026, [DOI 10.5281/zenodo.23345610](https://doi.org/10.5281/zenodo.23345610)) cataloga 363 risorse digitali che coprono 71 lingue, per un corpus di 226.228 testi e 2,19 miliardi di parole. Il catalogo documenta anche i suoi rifiuti: 85 risorse scartate, con le ragioni. Il codice è sotto licenza MIT, i dati sotto CC0.
 
 Tre cifre riassumono lo stato dell'arte:
 
-- il **53 %** delle risorse è in TEI/XML, il formato di edizione leggibile dalla macchina dell'umanistica digitale;
+- il **52 %** delle risorse è in TEI/XML, il formato di edizione leggibile dalla macchina dell'umanistica digitale;
 - il **65 %** offre un'API o un dump scaricabile;
 - il **63 %** non ha alcuna licenza aperta: la maggior parte è sotto copyright, «mista» o priva di qualsiasi indicazione.
 
@@ -75,14 +75,14 @@ Tre colli di bottiglia, misurati anziché affermati:
 
 1. **Le licenze.** Il 63 % delle risorse non è aperto.
 2. **L'accesso automatico.** Su 54 risorse della directory EMR passate al vaglio, solo 15 erano leggibili in massa. Le altre bloccano con HTTP 403, sfida Anubis, Cloudflare Turnstile o autenticazione: meccanismi testati e nominati uno per uno.
-3. **Il formato.** Il 47 % delle risorse resta in solo HTML, senza codifica utilizzabile.
+3. **Il formato.** Il 48 % delle risorse resta in solo HTML, senza codifica utilizzabile.
 
 Vi si aggiunge una quarta sfida: aggregare le entità nominate che tanti progetti codificano già in modo isolato.
 
 ## Perché adesso
 
-Perché l'IA fa saltare il blocco tecnico. Ciò che richiedeva un informatico, un laboratorio TEI e un budget di progetto diventa accessibile a un ricercatore solo: non l'edizione critica in sé, che resta un lavoro filologico, ma la sua catena di produzione. La posta in gioco si sposta dunque verso la scoperta, la licenza e l'interoperabilità: esattamente ciò che fornisce un catalogo vivo appoggiato a un corpus versionato, con uno strato di estrazione che legge il TEI. Da qui la risposta alla domanda iniziale: 362 risorse diagnosticate, 2,19 miliardi di parole, 71 lingue e una mappa di ciò che resta da fare.
+Perché l'IA fa saltare il blocco tecnico. Ciò che richiedeva un informatico, un laboratorio TEI e un budget di progetto diventa accessibile a un ricercatore solo: non l'edizione critica in sé, che resta un lavoro filologico, ma la sua catena di produzione. La posta in gioco si sposta dunque verso la scoperta, la licenza e l'interoperabilità: esattamente ciò che fornisce un catalogo vivo appoggiato a un corpus versionato, con uno strato di estrazione che legge il TEI. Da qui la risposta alla domanda iniziale: 363 risorse diagnosticate, 2,19 miliardi di parole, 71 lingue e una mappa di ciò che resta da fare.
 
 Il catalogo, il corpus e l'Atlas sono aperti: [sito Renascor](https://pantagrueliste.github.io/renascor/), [dati su Zenodo (CC0)](https://doi.org/10.5281/zenodo.23345610), [codice su GitHub (MIT)](https://github.com/Pantagrueliste/renascor). Ogni risorsa rifiutata è documentata, e ogni correzione è benvenuta.
 
-**Fonti.** Renascor v1.6.0 (sito e `data.json`); repository GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-28.v2026.11b.sqlite`; build Atlas v2.5 (cluster Hypatia, St Andrews).
+**Fonti.** Renascor v1.7.0 (sito e `data.json`); repository GitHub (MIT); Zenodo (CC0, DOI 10.5281/zenodo.23345610); `ustc_banded_2026-07-16.csv` (USTC, 1450-1700); `corpus_master.2026-11-30.v2026.11g.sqlite`; build Atlas v2.5 (cluster Hypatia, St Andrews).
