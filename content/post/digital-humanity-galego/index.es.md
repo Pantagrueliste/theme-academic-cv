@@ -1,0 +1,53 @@
+---
+title: "Reclamar su espacio: el gallego y la política de los datos lingüísticos"
+subtitle: "El primer episodio de Digital Humanity, un pódcast donde el código se encuentra con la cultura"
+
+summary: >
+  Los grandes modelos de lenguaje aprenden de lo que se escribe en línea, y para la mayoría de las lenguas del mundo eso es muy poco. El primer episodio de mi nuevo pódcast, Digital Humanity, se pregunta cómo el gallego reclama su lugar en los datos, con el lingüista Xosé Luís Regueira.
+
+date: "2026-12-07T00:00:00Z"
+lastmod: "2026-12-07T00:00:00Z"
+
+draft: false
+featured: true
+
+image:
+  caption: 'Portada de *Digital Humanity*, un pódcast donde el código se encuentra con la cultura.'
+  focal_point: "Center"
+  placement: 2
+  preview_only: false
+
+authors:
+- clement
+
+tags:
+- Humanidades digitales
+- Pódcast
+- Gallego
+- Lenguas de pocos recursos
+- IA
+- Multilingüismo
+
+categories:
+- Humanidades digitales
+---
+
+Una lengua que falta en los datos falta en las herramientas. Los grandes modelos de lenguaje se entrenan con lo que se escribe en línea, y para la mayoría de las lenguas del mundo eso es muy poco. Los traductores automáticos, los asistentes de voz y los chatbots sirven entonces a las lenguas que ya estaban bien servidas, y quien habla una lengua más pequeña aprende, interfaz tras interfaz, que el mundo digital se conduce en la lengua de otros. La pregunta ya no es solo si una lengua se habla, sino si está *en los datos*.
+
+Ese es el tema del primer episodio de **Digital Humanity**, el pódcast que acabo de lanzar: conversaciones con quienes dan forma a las humanidades digitales, de los manuscritos y las lenguas minoritarias a la IA y el acceso abierto.
+
+## El gallego como caso de estudio
+
+El gallego lo hablan millones de personas en el noroeste de España y, sin embargo, según los criterios del aprendizaje automático, es una lengua de pocos recursos. En *Claiming Space, Galego and the politics of language data*, Ana Barazal Barreira y yo conversamos con el lingüista [Xosé Luís Regueira](https://aclanthology.org/people/xose-luis-regueira), del Instituto da Lingua Galega (Universidade de Santiago de Compostela), sobre la recogida de datos para el gallego: por qué importa, quién hace el trabajo y qué está en juego cuando una lengua falta en los corpus que dan forma a nuestras herramientas digitales.
+
+Buena parte de la conversación gira en torno al [Proxecto Nós](https://aclanthology.org/2022.tdle-1.6.pdf), encargado por la Xunta de Galicia y desarrollado en la Universidade de Santiago de Compostela por el Instituto da Lingua Galega y el centro de investigación CiTIUS. Su objetivo es poner la inteligencia artificial al servicio de la lengua gallega: corpus con licencias abiertas, modelos de lenguaje, traducción automática, reconocimiento y síntesis de voz. Detrás de esas herramientas hay un trabajo más lento y menos visible: reunir textos, grabar voces (cualquiera puede [donar su voz](https://doagalego.nos.gal) al proyecto) y decidir qué gallego deben aprender las máquinas.
+
+## Por qué importa más allá de Galicia
+
+El episodio no trata solo del gallego. Cuando hice balance de los [textos del Renacimiento digitalizados con Renascor](/es/post/renascor/), la larga cola de las lenguas pequeñas resultó estar digitalizada por proyectos específicos, no por las grandes plataformas. El mismo patrón se repite hoy: las lenguas que entran en los datos son aquellas cuyas comunidades se organizan para introducirlas. El Proxecto Nós es un modelo de cómo hacerlo, con financiación pública, licencias abiertas y una universidad en su centro, y otras lenguas minoritarias y de pocos recursos tienen mucho que aprender de él.
+
+## Créditos y escucha
+
+*Digital Humanity* lo presentamos Ana Barazal Barreira y yo. Nuestro invitado es Xosé Luís Regueira. La voz en inglés es de Will Fowler, cuyo doblaje sostiene todo el episodio. Mi agradecimiento a los tres.
+
+El episodio (37 minutos, en inglés) está disponible en [Apple Podcasts](https://podcasts.apple.com/gb/podcast/claiming-space-galego-and-the-politics-of-language-data/id6841627052?i=1000805100494) y [Spotify](https://creators.spotify.com/pod/profile/clment85/episodes/Claiming-Space--Galego-and-the-politics-of-language-data-e3tc0be). Suscríbete para las próximas conversaciones y no dudes en escribirme con sugerencias de invitados.
