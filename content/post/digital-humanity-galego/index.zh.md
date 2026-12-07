@@ -40,7 +40,7 @@ categories:
 
 加利西亚语在西班牙西北部有数百万使用者，但按机器学习的标准，它是一种低资源语言。在《*Claiming Space, Galego and the politics of language data*》中，我和安娜·巴拉萨尔·巴雷拉与圣地亚哥-德孔波斯特拉大学加利西亚语研究所（Instituto da Lingua Galega）的语言学家[肖塞·路易斯·雷盖拉](https://aclanthology.org/people/xose-luis-regueira)讨论为加利西亚语收集数据：为什么这很重要，谁在做这项工作，以及当一种语言缺席于塑造我们数字工具的语料库时，什么在承受风险。
 
-对话的很大一部分围绕 [Proxecto Nós](https://aclanthology.org/2022.tdle-1.6.pdf) 展开。该项目由加利西亚自治区政府（Xunta de Galicia）委托，由圣地亚哥-德孔波斯特拉大学的加利西亚语研究所和 CiTIUS 研究中心实施，目标是让人工智能服务于加利西亚语：开放许可的语料库、语言模型、机器翻译、语音识别与语音合成。这些工具背后是更缓慢、更不显眼的工作：收集文本、录制声音（任何人都可以为项目[捐献自己的声音](https://doagalego.nos.gal)），以及决定机器应当学习哪一种加利西亚语。
+对话的很大一部分围绕 [Proxecto Nós](https://nos.gal/gl/proxecto-nos) 展开。该项目由加利西亚自治区政府（Xunta de Galicia）委托，由圣地亚哥-德孔波斯特拉大学的加利西亚语研究所和 CiTIUS 研究中心实施，目标是让人工智能服务于加利西亚语：开放许可的语料库、语言模型、机器翻译、语音识别与语音合成。这些工具背后是更缓慢、更不显眼的工作：收集文本、录制声音（任何人都可以为项目[捐献自己的声音](https://doagalego.nos.gal)），以及决定机器应当学习哪一种加利西亚语。
 
 ## 为何意义超越加利西亚
 
